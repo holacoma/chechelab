@@ -11,7 +11,7 @@ homepage to confirm the app is running.
 
 |Dependency|Version / Notes|
 |----------|---------------|
-|Ruby|3.3.9 (see `.ruby-version`)|
+|Ruby|3.3.14 (see `.ruby-version`)|
 |Bundler|2.5+ (ships with recent Rubies)|
 |PostgreSQL|13+ (configurable via `DB_USER` / `DB_PASS`)|
 |Node/Yarn|Not required (Importmap setup)|
